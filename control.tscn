@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://b1snbmo2sd60n"]
+
+[ext_resource type="Texture2D" uid="uid://db07h7oqkwf5y" path="res://New Piskel-2.png" id="1_0fbet"]
+[ext_resource type="Script" uid="uid://ca11a445iop5w" path="res://control.gd" id="1_62e2m"]
+
+[node name="Control" type="Control" unique_id=228850761]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_62e2m")
+
+[node name="NewPiskel2" type="Sprite2D" parent="." unique_id=1881710303]
+position = Vector2(577, 321.50003)
+scale = Vector2(48.083332, 46.21429)
+texture = ExtResource("1_0fbet")
+
+[node name="Panel" type="Panel" parent="." unique_id=542273975]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.017
+offset_left = 130.0
+offset_top = 165.0
+offset_right = 1001.416
+offset_bottom = 609.0
+
+[node name="Button" type="Button" parent="Panel" unique_id=1975069913]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 86.0
+offset_right = 339.0
+offset_bottom = 203.0
+theme_override_font_sizes/font_size = 50
+text = "LEVEL 1
+"
+
+[node name="Button2" type="Button" parent="Panel" unique_id=1545075581]
+layout_mode = 0
+offset_left = 95.0
+offset_top = 277.0
+offset_right = 344.0
+offset_bottom = 394.0
+theme_override_font_sizes/font_size = 50
+text = "LEVEL 3
+
+"
+
+[node name="Button3" type="Button" parent="Panel" unique_id=560195440]
+layout_mode = 0
+offset_left = 569.0
+offset_top = 289.0
+offset_right = 818.0
+offset_bottom = 406.0
+theme_override_font_sizes/font_size = 50
+text = "LEVEL 4
+"
+
+[node name="Button4" type="Button" parent="Panel" unique_id=1625542380]
+layout_mode = 0
+offset_left = 567.0
+offset_top = 79.0
+offset_right = 816.0
+offset_bottom = 196.0
+theme_override_font_sizes/font_size = 50
+text = "LEVEL 2
+
+"
+
+[node name="Label" type="Label" parent="." unique_id=1938297476]
+layout_mode = 0
+offset_left = 381.0
+offset_top = 10.0
+offset_right = 789.0
+offset_bottom = 153.0
+theme_override_font_sizes/font_size = 50
+text = "CHOSE E LEVEL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="back" type="Button" parent="." unique_id=108908562]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 7.0
+offset_right = 114.0
+offset_bottom = 66.0
+theme_override_font_sizes/font_size = 30
+text = "BACK"
+
+[connection signal="pressed" from="Panel/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Panel/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Panel/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Panel/Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="back" to="." method="_on_back_pressed"]

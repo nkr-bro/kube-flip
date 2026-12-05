@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://baqxuc3adfao4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bnh22"]
+size = Vector2(85.5, 71)
+
+[node name="block" type="StaticBody2D" unique_id=524948580]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1575957659]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1359951085]
+self_modulate = Color(0, 18.892, 18.892, 1)
+position = Vector2(44.25, 35.5)
+shape = SubResource("RectangleShape2D_bnh22")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1494692484]
+offset_right = 88.0
+offset_bottom = 71.0

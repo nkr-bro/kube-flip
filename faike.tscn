@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://djasbs6wsts8i"]
+
+[ext_resource type="Script" uid="uid://b1d1adej4o6ve" path="res://spike.gd" id="1_iirbu"]
+
+[node name="Spike" type="Area2D" unique_id=1898841196]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_iirbu")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1090109279]
+polygon = PackedVector2Array(204, 637, 300, 637, 252, 565)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=685609995]
+polygon = PackedVector2Array(204, 637, 252, 565, 300, 637, 300, 637)
+disabled = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

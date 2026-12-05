@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://b8t4nmh63u55n"]
+
+[ext_resource type="Script" uid="uid://28u15j67h5h3" path="res://win_2.gd" id="1_ao1om"]
+[ext_resource type="Texture2D" uid="uid://db07h7oqkwf5y" path="res://New Piskel-2.png" id="1_edm64"]
+
+[node name="Control" type="Control" unique_id=1803904654]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ao1om")
+
+[node name="NewPiskel2" type="Sprite2D" parent="." unique_id=679424259]
+position = Vector2(575.99994, 324)
+scale = Vector2(48, 46.285717)
+texture = ExtResource("1_edm64")
+
+[node name="Label" type="Label" parent="." unique_id=1142089239]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 0.018000001
+offset_left = 356.0
+offset_top = 95.0
+offset_right = 756.0
+offset_bottom = 226.336
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 40
+text = "CONGRATULATIONS!
+YOU WIN ! LEVEL 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1581472761]
+layout_mode = 0
+offset_left = 179.0
+offset_top = 309.0
+offset_right = 457.0
+offset_bottom = 427.0
+theme_override_colors/font_color = Color(0, 0.99215686, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "GO TO MAIN MENU"
+
+[node name="Button2" type="Button" parent="." unique_id=1757397174]
+layout_mode = 0
+offset_left = 634.0
+offset_top = 306.0
+offset_right = 912.0
+offset_bottom = 424.0
+theme_override_colors/font_color = Color(0, 0.99215686, 0, 1)
+theme_override_font_sizes/font_size = 40
+text = "NEXT LEVEL
+"
+
+[node name="Button3" type="Button" parent="." unique_id=1805465708]
+layout_mode = 0
+offset_left = 632.0
+offset_top = 481.0
+offset_right = 910.0
+offset_bottom = 599.0
+theme_override_colors/font_color = Color(0, 0.99215686, 0, 1)
+theme_override_font_sizes/font_size = 50
+text = "QUIT"
+
+[node name="Button4" type="Button" parent="." unique_id=27566610]
+layout_mode = 0
+offset_left = 180.0
+offset_top = 486.0
+offset_right = 458.0
+offset_bottom = 604.0
+theme_override_colors/font_color = Color(0, 0.99215686, 0, 1)
+theme_override_font_sizes/font_size = 50
+text = "LEVELS
+"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]

@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://bslmer0ocjqjt"]
+
+[ext_resource type="Script" uid="uid://bvxklwt4vjqlt" path="res://win_4.gd" id="1_1o7lj"]
+[ext_resource type="Texture2D" uid="uid://db07h7oqkwf5y" path="res://New Piskel-2.png" id="1_p8kg2"]
+
+[node name="win4" type="Control" unique_id=1209739319]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1o7lj")
+
+[node name="NewPiskel2" type="Sprite2D" parent="." unique_id=1392332406]
+position = Vector2(576, 324)
+scale = Vector2(48.000004, 46.285713)
+texture = ExtResource("1_p8kg2")
+
+[node name="Label" type="Label" parent="." unique_id=1824065944]
+layout_mode = 0
+offset_left = 308.0
+offset_top = 82.0
+offset_right = 824.0
+offset_bottom = 275.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_font_sizes/font_size = 45
+text = "CONGRATULATIONS!
+YOU WIN ! LEVEL 4
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1254198938]
+layout_mode = 0
+offset_left = 331.0
+offset_top = 245.0
+offset_right = 794.0
+offset_bottom = 397.0
+theme_override_colors/font_color = Color(0, 0.8745098, 0, 1)
+theme_override_font_sizes/font_size = 50
+text = "GO TO MAIN MENU"
+
+[node name="Button2" type="Button" parent="." unique_id=1250553311]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 449.0
+offset_right = 539.0
+offset_bottom = 601.0
+theme_override_colors/font_color = Color(0, 0.8745098, 0, 1)
+theme_override_font_sizes/font_size = 60
+text = "LEVELS"
+
+[node name="Button3" type="Button" parent="." unique_id=641394516]
+layout_mode = 0
+offset_left = 646.0
+offset_top = 450.0
+offset_right = 1109.0
+offset_bottom = 602.0
+theme_override_colors/font_color = Color(0, 0.8745098, 0, 1)
+theme_override_font_sizes/font_size = 60
+text = "QUIT"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]

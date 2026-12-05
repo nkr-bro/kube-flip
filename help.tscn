@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dimt601r3t4k7"]
+
+[ext_resource type="Script" uid="uid://ci8m7ve0vdfnp" path="res://help.gd" id="1_4abyq"]
+[ext_resource type="Texture2D" uid="uid://db07h7oqkwf5y" path="res://New Piskel-2.png" id="1_e3oed"]
+
+[node name="HELP" type="Control" unique_id=1939992757]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4abyq")
+
+[node name="NewPiskel2" type="Sprite2D" parent="." unique_id=876860109]
+position = Vector2(582.99994, 320.00003)
+scale = Vector2(48.83333, 46.71429)
+texture = ExtResource("1_e3oed")
+
+[node name="Panel" type="Panel" parent="." unique_id=1822408226]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.017
+anchor_bottom = 0.031000001
+offset_left = 210.0
+offset_top = 47.0
+offset_right = 905.416
+offset_bottom = 537.912
+
+[node name="Label" type="Label" parent="Panel" unique_id=217450403]
+layout_mode = 0
+offset_right = 711.0
+offset_bottom = 510.0
+theme_override_font_sizes/font_size = 30
+text = "HOW TO PLAY
+
+Your cube moves forward automatically.
+Press Space to jump.
+Hold Space to jump again each time you land."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1925263626]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 10.0
+offset_right = 154.0
+offset_bottom = 77.0
+theme_override_font_sizes/font_size = 30
+text = "BACK"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

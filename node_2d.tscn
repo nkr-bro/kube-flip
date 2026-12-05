@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://b4ncl0si2yo7t"]
+
+[ext_resource type="Script" uid="uid://dy36lc5y5qvjl" path="res://node_2d.gd" id="1_0e48y"]
+[ext_resource type="Texture2D" uid="uid://db07h7oqkwf5y" path="res://New Piskel-2.png" id="1_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=1623389614]
+script = ExtResource("1_0e48y")
+
+[node name="NewPiskel2" type="Sprite2D" parent="." unique_id=960868213]
+position = Vector2(577, 327)
+scale = Vector2(48.25, 46.714287)
+texture = ExtResource("1_wtcfe")
+
+[node name="Label" type="Label" parent="." unique_id=788199115]
+modulate = Color(1, 1, 0, 1)
+offset_left = 283.0
+offset_top = 36.0
+offset_right = 821.0
+offset_bottom = 120.0
+theme_override_font_sizes/font_size = 50
+text = "KUBE FLIP
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=901321595]
+offset_left = 336.0
+offset_top = 214.0
+offset_right = 780.0
+offset_bottom = 323.0
+theme_override_colors/font_color = Color(1.9189752, 2.1537395, 0, 1)
+theme_override_colors/font_focus_color = Color(0.9852839, 0.94369334, 0.8817926, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0.98039216, 0.30980393, 1)
+theme_override_colors/icon_normal_color = Color(0, 1, 1, 1)
+theme_override_colors/icon_focus_color = Color(0, 1, 1, 1)
+theme_override_colors/icon_pressed_color = Color(0, 1, 1, 1)
+theme_override_font_sizes/font_size = 50
+text = "PLAY"
+
+[node name="Button3" type="Button" parent="." unique_id=1491412823]
+offset_left = 1030.0
+offset_top = 11.0
+offset_right = 1135.0
+offset_bottom = 59.0
+theme_override_font_sizes/font_size = 30
+text = "help"
+
+[node name="Button2" type="Button" parent="." unique_id=1393671945]
+offset_left = 333.0
+offset_top = 401.0
+offset_right = 777.0
+offset_bottom = 510.0
+theme_override_colors/font_color = Color(1, 0.94509804, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 1, 0, 1)
+theme_override_font_sizes/font_size = 50
+text = "QUIT"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
