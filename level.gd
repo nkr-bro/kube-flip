@@ -3,7 +3,7 @@ var on_menu = false
 @onready var last_f = $flor5
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	Global.run_d = false
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -26,9 +26,7 @@ func _physics_process(delta: float) -> void:
 			get_tree().paused = true
 			on_menu = true
 	
-		
-
-
+	
 func _on_finish_body_entered(body: Node2D) -> void:
 	if body.name == "run_men":
 		Global.level_1_go = true
@@ -145,3 +143,32 @@ func _on_finsih_body_entered(body: Node2D) -> void:
 		if body.name == "run_men":
 			get_tree().change_scene_to_file("res://win_4.tscn")
 			Global.level_4_go = true
+
+
+func _on_lox_gravity_body_entered(body: Node2D) -> void:
+	if body.name == "run_men":
+		Global.boost_jump = true
+		
+
+
+func _on_lox_gravity_body_exited(body: Node2D) -> void:
+	if body.name == "run_men":
+		Global.boost_jump = false
+
+
+func _on_direction_run_body_entered(body: Node2D) -> void:
+	if body.name == "run_men":
+		body.gravity = -1
+		Global.run_d = true
+	
+
+
+func _on_lavtxa_body_entered(body: Node2D) -> void:
+	if body.name == "run_men":
+		body.gravity = 1
+		Global.run_d = false
+
+
+func _on_vverx_body_entered(body: Node2D) -> void:
+	if body.name == "run_men":
+		body.gravity = -1
